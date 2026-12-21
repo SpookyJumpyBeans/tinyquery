@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>tinyquery + tinydelta</title>
   <meta name="description" content="A small SQL engine and table format, running in your browser with Pyodide.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;700&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -17,15 +20,16 @@
       next to what actually happened.
     </p>
     <p class="links">
-      <a href="https://github.com/SpookyJumpyBeans/tinyquery">tinyquery</a>
-      <a href="https://github.com/SpookyJumpyBeans/tinydelta">tinydelta</a>
+      Source on GitHub:
+      <a href="https://github.com/SpookyJumpyBeans/tinyquery">tinyquery</a> and
+      <a href="https://github.com/SpookyJumpyBeans/tinydelta">tinydelta</a>.
     </p>
   </header>
 
   <main class="layout">
     <section class="panel query" aria-labelledby="query-heading">
       <div class="panel-head">
-        <h2 id="query-heading">Query</h2>
+        <h2 id="query-heading"><span class="n" aria-hidden="true">01</span>Query</h2>
         <div class="presets" id="presets" role="group" aria-label="Example queries"></div>
       </div>
       <textarea id="sql" spellcheck="false" autocomplete="off" rows="8"
@@ -38,7 +42,7 @@
     </section>
 
     <section class="panel controls" aria-labelledby="controls-heading">
-      <h2 id="controls-heading">Time travel and planner</h2>
+      <h2 id="controls-heading"><span class="n" aria-hidden="true">03</span>Time travel and planner</h2>
       <div class="controls-grid">
         <div class="timeline">
           <div class="timeline-head">
@@ -74,7 +78,7 @@
 
     <section class="panel plan" aria-labelledby="plan-heading">
       <div class="panel-head">
-        <h2 id="plan-heading">Plan</h2>
+        <h2 id="plan-heading"><span class="n" aria-hidden="true">04</span>Plan</h2>
         <div class="legend" aria-hidden="true">
           <span><span class="swatch est"></span>Estimated rows</span>
           <span><span class="swatch act"></span>Actual rows</span>
@@ -93,12 +97,12 @@
     </section>
 
     <section class="panel results" aria-labelledby="results-heading">
-      <h2 id="results-heading">Result</h2>
+      <h2 id="results-heading"><span class="n" aria-hidden="true">02</span>Result</h2>
       <div id="results" class="results-body"></div>
     </section>
 
     <section class="panel tables" aria-labelledby="tables-heading">
-      <h2 id="tables-heading">Tables</h2>
+      <h2 id="tables-heading"><span class="n" aria-hidden="true">05</span>Tables</h2>
       <dl class="table-list">
         <dt><code>orders</code> <span class="tag">tinydelta</span></dt>
         <dd><code>id, customer_id, region, year</code>; <span id="orders-history">loading…</span></dd>
